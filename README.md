@@ -25,7 +25,7 @@ python cricket_game.py
 Group project by four students. Submitted by Shinjini Ghosh.
 
 ## My contribution
-(Write 2 lines here about what you did.)
+I worked on the objective, features and functions of the project, and took part in planning how the game works with my team.
 
 ## What I learned
 - Using `random` to simulate the computer's choices
